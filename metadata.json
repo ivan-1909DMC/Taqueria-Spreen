@@ -1,0 +1,6 @@
+{
+  "name": "Tacos Spreen",
+  "description": "Una aplicación premium de Tacos Spreen con inicio de sesión de Google, roles de cliente, administrador y empleado, gestión en tiempo real de pedidos e inventario.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
